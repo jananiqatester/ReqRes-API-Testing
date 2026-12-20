@@ -28,7 +28,7 @@
 		},
 		{
 			"key": "api_key",
-			"value": "reqres_e298a9b9ce6e41d28fc5190685f34d4a",
+			"value": "OUR_API_KEY_HERE",
 			"type": "default",
 			"enabled": true
 		}
